@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/crypto_app/__init__.py
+src/crypto_app/cli.py
+src/crypto_app/config.py
+src/crypto_app/data.py
+src/crypto_app/indicators.py
+src/crypto_app/strategy.py
+src/crypto_app.egg-info/PKG-INFO
+src/crypto_app.egg-info/SOURCES.txt
+src/crypto_app.egg-info/dependency_links.txt
+src/crypto_app.egg-info/requires.txt
+src/crypto_app.egg-info/top_level.txt
+tests/test_indicators.py
+tests/test_strategy.py
